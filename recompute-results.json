@@ -1,0 +1,251 @@
+{
+ "results": {
+  "2026": {
+   "NX": {
+    "SEE_default": "3.48590",
+    "SEFA_default": "1.329900",
+    "certs_default": "21560.000000",
+    "cost_default": "1774819.20",
+    "SEE_actual": "2.34",
+    "direct": "2.34",
+    "SEFA_actual": "1.2727985400",
+    "certs_actual": "10672.0146000000",
+    "cost_actual": "878520.24",
+    "cost_statusquo": "1774819.20",
+    "statusquo_raw_actual": "1775395.44",
+    "saving": "896298.96",
+    "saving_pct": "50.5",
+    "breakeven_direct": "3.4288"
+   },
+   "YN": {
+    "SEE_default": "3.30000",
+    "SEFA_default": "1.387425",
+    "certs_default": "9562.875000",
+    "cost_default": "787215.87",
+    "SEE_actual": "2.2281878292000",
+    "direct": "2.2281878292000",
+    "SEFA_actual": "1.387425",
+    "certs_actual": "4203.8141460000000",
+    "cost_actual": "346057.98",
+    "cost_statusquo": "787215.87",
+    "statusquo_raw_actual": null,
+    "saving": "441157.89",
+    "saving_pct": "56.0",
+    "breakeven_direct": "3.3000"
+   },
+   "SD": {
+    "SEE_default": "1.56200",
+    "SEFA_default": "0.649350",
+    "certs_default": "18253.000000",
+    "cost_default": "1502586.96",
+    "SEE_actual": "0.7507727393568",
+    "direct": "0.6992627393568",
+    "SEFA_actual": "0.55194750",
+    "certs_actual": "3976.5047871360000",
+    "cost_actual": "327345.87",
+    "cost_statusquo": "1286993.74",
+    "statusquo_raw_actual": "1286993.74",
+    "saving": "1175241.09",
+    "saving_pct": "78.2",
+    "breakeven_direct": "1.4131"
+   },
+   "JS": {
+    "SEE_default": "3.48590",
+    "SEFA_default": "1.329900",
+    "certs_default": "10780.000000",
+    "cost_default": "887409.60",
+    "SEE_actual": "0.69",
+    "direct": "0.69",
+    "SEFA_actual": "0.063375",
+    "certs_actual": "3133.125000",
+    "cost_actual": "257918.85",
+    "cost_statusquo": "257918.85",
+    "statusquo_raw_actual": "257918.85",
+    "saving": "629490.75",
+    "saving_pct": "70.9",
+    "breakeven_direct": "2.2194"
+   }
+  },
+  "2027": {
+   "NX": {
+    "SEE_default": "3.80280",
+    "SEFA_default": "1.29580",
+    "certs_default": "25070.00000",
+    "cost_default": "2063762.40",
+    "SEE_actual": "2.34",
+    "direct": "2.34",
+    "SEFA_actual": "1.240162680",
+    "certs_actual": "10998.373200000",
+    "cost_actual": "905386.08",
+    "cost_statusquo": "1779264.48",
+    "statusquo_raw_actual": "1779264.48",
+    "saving": "1158376.32",
+    "saving_pct": "56.1",
+    "breakeven_direct": "3.7472"
+   },
+   "YN": {
+    "SEE_default": "3.60000",
+    "SEFA_default": "1.35185",
+    "certs_default": "11240.75000",
+    "cost_default": "925338.54",
+    "SEE_actual": "2.2281878292000",
+    "direct": "2.2281878292000",
+    "SEFA_actual": "1.35185",
+    "certs_actual": "4381.6891460000000",
+    "cost_actual": "360700.65",
+    "cost_statusquo": "925338.54",
+    "statusquo_raw_actual": null,
+    "saving": "564637.89",
+    "saving_pct": "61.0",
+    "breakeven_direct": "3.6000"
+   },
+   "SD": {
+    "SEE_default": "1.70400",
+    "SEFA_default": "0.63270",
+    "certs_default": "21426.00000",
+    "cost_default": "1763788.32",
+    "SEE_actual": "0.7507727393568",
+    "direct": "0.6992627393568",
+    "SEFA_actual": "0.5377950",
+    "certs_actual": "4259.5547871360000",
+    "cost_actual": "350646.55",
+    "cost_statusquo": "1286993.74",
+    "statusquo_raw_actual": "1286993.74",
+    "saving": "1413141.77",
+    "saving_pct": "80.1",
+    "breakeven_direct": "1.5576"
+   },
+   "JS": {
+    "SEE_default": "3.80280",
+    "SEFA_default": "1.29580",
+    "certs_default": "12535.00000",
+    "cost_default": "1031881.20",
+    "SEE_actual": "0.69",
+    "direct": "0.69",
+    "SEFA_actual": "0.06175",
+    "certs_actual": "3141.25000",
+    "cost_actual": "258587.70",
+    "cost_statusquo": "258587.70",
+    "statusquo_raw_actual": "258587.70",
+    "saving": "773293.50",
+    "saving_pct": "74.9",
+    "breakeven_direct": "2.5688"
+   }
+  },
+  "2028": {
+   "NX": {
+    "SEE_default": "4.11970",
+    "SEFA_default": "1.22760",
+    "certs_default": "28921.00000",
+    "cost_default": "2380776.72",
+    "SEE_actual": "2.34",
+    "direct": "2.34",
+    "SEFA_actual": "1.174890960",
+    "certs_actual": "11651.090400000",
+    "cost_actual": "959117.76",
+    "cost_statusquo": "1787002.56",
+    "statusquo_raw_actual": "1787002.56",
+    "saving": "1421658.96",
+    "saving_pct": "59.7",
+    "breakeven_direct": "4.0670"
+   },
+   "YN": {
+    "SEE_default": "3.90000",
+    "SEFA_default": "1.28070",
+    "certs_default": "13096.50000",
+    "cost_default": "1078103.88",
+    "SEE_actual": "2.2281878292000",
+    "direct": "2.2281878292000",
+    "SEFA_actual": "1.28070",
+    "certs_actual": "4737.4391460000000",
+    "cost_actual": "389985.99",
+    "cost_statusquo": "1078103.88",
+    "statusquo_raw_actual": null,
+    "saving": "688117.89",
+    "saving_pct": "63.8",
+    "breakeven_direct": "3.9000"
+   },
+   "SD": {
+    "SEE_default": "1.84600",
+    "SEFA_default": "0.59940",
+    "certs_default": "24932.00000",
+    "cost_default": "2052402.24",
+    "SEE_actual": "0.7507727393568",
+    "direct": "0.6992627393568",
+    "SEFA_actual": "0.5094900",
+    "certs_actual": "4825.6547871360000",
+    "cost_actual": "397247.90",
+    "cost_statusquo": "1286993.74",
+    "statusquo_raw_actual": "1286993.74",
+    "saving": "1655154.34",
+    "saving_pct": "80.6",
+    "breakeven_direct": "1.7046"
+   },
+   "JS": {
+    "SEE_default": "4.11970",
+    "SEFA_default": "1.22760",
+    "certs_default": "14460.50000",
+    "cost_default": "1190388.36",
+    "SEE_actual": "0.69",
+    "direct": "0.69",
+    "SEFA_actual": "0.05850",
+    "certs_actual": "3157.50000",
+    "cost_actual": "259925.40",
+    "cost_statusquo": "259925.40",
+    "statusquo_raw_actual": "259925.40",
+    "saving": "930462.96",
+    "saving_pct": "78.2",
+    "breakeven_direct": "2.9506"
+   }
+  }
+ },
+ "levers": {
+  "NX_pig_iron_ledger": "821609.99",
+  "NX_sinter_ledger": "75265.21",
+  "SD_clinker_ledger": "908726.36",
+  "SD_lab_NCV": "50921.50",
+  "NX_measured_direct_without_precursors_vs_default_cost": "1775395.44"
+ },
+ "sensitivity": {
+  "NX direct 2.0": [
+   "598632.24",
+   "1176186.96"
+  ],
+  "NX direct 2.8": [
+   "1257192.24",
+   "517626.96"
+  ],
+  "NX precursor ratios -10%": [
+   "968207.76",
+   "806611.44"
+  ],
+  "YN AEM 0.2": [
+   "109315.21",
+   "677900.66"
+  ],
+  "YN AEM 2.8": [
+   "917629.32",
+   "0.00"
+  ],
+  "YN anode net consumption 0.45": [
+   "390215.22",
+   "397000.65"
+  ],
+  "SD grid EF 0.4": [
+   "299077.19",
+   "1203509.77"
+  ],
+  "SD grid EF 0.8": [
+   "355614.56",
+   "1146972.40"
+  ],
+  "JS direct 0.08": [
+   "6842.85",
+   "880566.75"
+  ],
+  "JS direct 1.0": [
+   "385514.85",
+   "501894.75"
+  ]
+ }
+}
